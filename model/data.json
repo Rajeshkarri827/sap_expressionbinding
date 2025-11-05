@@ -1,0 +1,11 @@
+{
+  "emp": {
+    "name": "Rajesh",
+    "age": 25,
+    "basic": 30000,
+    "hra": 5000,
+    "bonus": 2000,
+    "isActive": true,
+    "status": "Active"
+  }
+}

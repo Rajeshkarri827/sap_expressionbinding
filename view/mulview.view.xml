@@ -1,0 +1,24 @@
+<mvc:View
+    controllerName="naruto.project3.controller.mulview"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <Page id="page" title="Expression Binding Example">
+        <VBox id="_IDGenVBox" class="sapUiSmallMargin">
+
+            <Text id="_IDGenText1" text="Name: {emp>/emp/name}" />
+            
+            <Text id="_IDGenText2" text="{= 'Total Salary: ₹' + ( ${emp>/emp/basic} + ${emp>/emp/hra} + ${emp>/emp/bonus} ) }" />
+
+            <Text id="_IDGenText3" text="{= ${emp>/emp/age} &gt;= 18 ? 'Adult' : 'Minor' }" />
+
+            <Text id="_IDGenText4" text="{= ${emp>/emp/isActive} ? 'Currently Active' : 'Inactive' }" />
+
+            <Text id="_IDGenText5" text="{= 'Employee ' + ${emp>/emp/name} + ' is ' + ${emp>/emp/status} + ' and earns ₹' + ( ${emp>/emp/basic} + ${emp>/emp/hra} + ${emp>/emp/bonus} ) }" />
+
+            <Text id="_IDGenText6" text="{= (${emp>/emp/basic} + ${emp>/emp/hra} + ${emp>/emp/bonus}) &gt; 40000 ? 'High Earner' : 'Moderate Earner' }" />
+
+        </VBox>
+    </Page>
+
+</mvc:View>
